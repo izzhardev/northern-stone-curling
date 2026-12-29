@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northern Stone Curling</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #1a2430; color: #eef4fb; font-family: "Trebuchet MS", "Segoe UI", sans-serif; }
+    body { display: grid; place-items: center; }
+    #wrap { width: min(100vw, 1280px); padding: 10px; box-sizing: border-box; }
+    canvas { width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 18px 50px rgba(0,0,0,.35); background: #dfeaf3; }
+    .hint { margin-top: 8px; font-size: 13px; color: #c7d6e5; text-align: center; letter-spacing: .2px; }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="720" aria-label="Northern Stone Curling game" role="img"></canvas>
+    <div class="hint">Aim: mouse or A/D. Power: hold Space or hold mouse button, release to throw. Sweep while sliding: hold Space or mouse. R = restart.</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
